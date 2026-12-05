@@ -3,4 +3,4 @@ Allow: /
 Disallow: /criar-icones.html
 Disallow: /servicos-melhorado.html
 
-Sitemap: https://www.benovet.com.br/sitemap.xml
+Sitemap: https://benovet.com.br/sitemap.xml
