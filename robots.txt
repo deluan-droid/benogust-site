@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /criar-icones.html
+Disallow: /servicos-melhorado.html
+
+Sitemap: https://www.benovet.com.br/sitemap.xml
